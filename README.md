@@ -288,7 +288,4 @@ This is an easy guide to installing a help desk ticketing system called osTicket
 <br />
 <br />
 <h3 align="center"> Congrats, You've Finished Installing osTicket.</h3>
-Highlight connections
-1 connections found
-Actions
-# osticket-prereqs
+
